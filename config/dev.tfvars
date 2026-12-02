@@ -23,4 +23,5 @@ tags = {
   purpose      = "terraform-workshop-sandbox"
   owner        = "admin@MngEnv421485.onmicrosoft.com"
   delete-after = "2026-12-14"
+  cost_center  = "ede-lab"
 }
